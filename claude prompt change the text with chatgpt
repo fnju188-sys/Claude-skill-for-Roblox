@@ -1,0 +1,120 @@
+Work directly within "Place 1"—already open in Roblox Studio—via MCP.
+
+MISSION
+Recreate the ORANGE dragon from the attached image in 3D, using only native Roblox parts, and apply the native Roblox "STUDS" texture to all compatible surfaces.
+
+Build the model directly inside the Workspace. Do not provide scripts for me to copy and paste.
+
+The attached image serves as the primary reference for the silhouette, proportions, facial features, colors, and details.
+
+1. ANALYZING THE REFERENCE
+
+Before you begin building, carefully observe:
+- The large head and elongated snout.
+- The angled brow ridges and large, golden-orange eyes.
+- The slightly open mouth and white teeth.
+- The two large horns, oriented upward and toward the back.
+- The spikes along the sides of the head.
+- The thick neck and the underbelly, which consists of individual plates.
+- The short arms, thick thighs, and broad feet.
+- The large, outstretched wings.
+- The long, thick tail, which curves upward.
+- The light-colored spikes running along the back and tail.
+
+Hidden areas should naturally extend from the visible forms, maintaining a consistent anatomy.
+
+2. CONSTRUCTION USING ROBLOX PARTS
+
+Use only the following:
+- Parts (Block, Ball, and Cylinder shapes).
+- WedgeParts.
+- CornerWedgeParts.
+- Native SpecialMeshes (only if absolutely necessary; do not use external asset IDs).
+
+Do not use Blender, imported models, external MeshParts, or assets from the Toolbox.
+
+The final result should be:
+- Classic Roblox-style, but with a premium finish.
+- Semi-cubic and low-poly.
+- Detailed, with well-constructed volumes.
+- Slightly rounded, achieved through the strategic orientation of multiple parts.
+- Clear, readable, and faithful to the reference image.
+
+Avoid reducing the dragon to just a few large, simple cubes. Construct the head, cheeks, shoulders, thighs, and tail using intermediate-sized volumes to capture their contours.
+
+Also, avoid accumulating tiny parts that do not contribute to the overall silhouette.
+
+3. NATIVE ROBLOX STUDS — ALL SIDES
+
+This is an essential requirement.
+
+For every compatible part, apply:
+- TopSurface = Enum.SurfaceType.Studs
+- BottomSurface = Enum.SurfaceType.Studs
+- LeftSurface = Enum.SurfaceType.Studs
+- RightSurface = Enum.SurfaceType.Studs
+- FrontSurface = Enum.SurfaceType.Studs
+- BackSurface = Enum.SurfaceType.Studs
+
+I want the native Roblox "studs" pattern, visible on both horizontal AND vertical faces.
+
+Do not create thousands of small cylinders to mimic the studs.
+Do not use external texture images or Decals to replace them.
+
+Prioritize parts whose surfaces correctly display the studs. Verify the result visually within Studio; do not assume that a surface property will necessarily produce a visible pattern on a curved surface or a mesh.
+
+The eyes, pupils, and teeth may remain smooth to preserve the character's expression.
+
+The pattern must remain well-proportioned: adjust the overall scale of the dragon so that the stud density closely matches the reference, without distorting the dragon's proportions.
+
+4. ANATOMY AND COLORS
+
+HEAD
+- Large, orange head; expressive and slightly angular.
+- Long, wide snout with a square-shaped tip.
+- Distinct lower jaw.
+- Mouth slightly open, with a dark interior.
+- A few clearly visible, white, triangular teeth.
+- Two large, golden-orange eyes with black pupils and small white highlights.
+- Thick, slanted orange brow ridges to convey a determined gaze.
+- Cheeks sculpted using multiple volumes. - Orange lateral spikes with golden-yellow areas.
+
+HORNS
+- Two large, tapered horns, directed upward and backward.
+- Replicate the visible colors: one brown horn and one ivory horn.
+- Construct their curvature using several segments that become progressively thinner.
+- Use wedge pieces to achieve clean, pointed tips.
+
+BODY
+- Compact and powerful orange torso.
+- Thick neck.
+- Golden-yellow chest and belly.
+- Separate, overlapping ventral plates that follow the contours of the neck and belly.
+- Voluminous shoulders and hips, without appearing spherical.
+- Ivory-colored dorsal spikes.
+
+ARMS AND LEGS
+- Two short arms, positioned slightly forward.
+- Three brown claws on each hand.
+- Two large thighs.
+- Wide, stable feet.
+- Three large brown claws on each foot.
+- Discreet joints that remain consistent with the overall volume.
+
+WINGS
+- Two full 3D wings, shown in an extended position.
+- Sturdy orange framework.
+- Golden-orange membranes.
+- Distinct veins connecting the base to the tips.
+- Membranes constructed using thin panels and wedge pieces.
+- Lower edge divided into several sections.
+- Pointed tips, with a silhouette that matches the reference image.
+- Sufficient thickness to ensure the wings remain clearly defined when viewed from behind.
+- Avoid using large, flat rectangular pieces for the wings.
+
+TAIL
+- Long orange tail, thick at the base.
+- Gradually decreases in thickness.
+- Features a sweeping curve to the side, with the tip turned upward, as shown in the image.
+- Constructed using oriented segments with smooth transitions.
+- Golden-yellow underside.
